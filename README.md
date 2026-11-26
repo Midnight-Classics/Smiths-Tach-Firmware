@@ -27,9 +27,5 @@ Going back to an earlier release is safe: choose it in TachFlash and press
 
 ## What is in a release
 
-| File | What it is |
-|---|---|
-| `tach-g031-fw-vX.Y.bin` | the firmware image TachFlash loads |
-| `tach-g031-fw-vX.Y.elf` | the same build with debug information |
-
-The release notes give the build's version stamp and the SHA-256 of the image.
+One file: `tach-g031-fw-vX.Y.bin`, the firmware image TachFlash loads. The
+release notes give the build's version stamp and the SHA-256 of the image.
