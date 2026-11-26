@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "repo": "Midnight-Classics/Smiths-Tach-Firmware",
+  "releases": [
+    {
+      "tag": "fw-v0.1",
+      "published": "2026-11-26",
+      "summary": "First build with board serial numbers; bench tested only",
+      "prerelease": true,
+      "asset": "tach-g031-fw-v0.1.bin",
+      "size": 39248,
+      "sha256": "d8cddb57300cb24dd8a5a69fe7f1fac8eb36a39f811fc799f6e5136cfc143e1e",
+      "fw": "fw=ac4e533 built=2026-11-26"
+    }
+  ]
+}
